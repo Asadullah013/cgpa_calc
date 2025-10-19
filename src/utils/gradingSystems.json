@@ -1,0 +1,3059 @@
+{
+  "universities": [
+    {
+      "name": "Abasyn University",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "85-100",
+          "standing": "Outstanding"
+        },
+        "A-": {
+          "points": 3.67,
+          "range": "80-84",
+          "standing": "Excellent"
+        },
+        "B+": {
+          "points": 3.33,
+          "range": "75-79",
+          "standing": "Very Good"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "70-74",
+          "standing": "Good"
+        },
+        "B-": {
+          "points": 2.67,
+          "range": "65-69",
+          "standing": "Above Average"
+        },
+        "C+": {
+          "points": 2.33,
+          "range": "61-64",
+          "standing": "Average"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "58-60",
+          "standing": "Moderate"
+        },
+        "C-": {
+          "points": 1.67,
+          "range": "55-57",
+          "standing": "Acceptable"
+        },
+        "D+": {
+          "points": 1.33,
+          "range": "53-54",
+          "standing": "Pass"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50-52",
+          "standing": "Pass"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Below 50",
+          "standing": "Fail"
+        },
+        "I*": {
+          "points": "-",
+          "note": "Incomplete"
+        }
+      }
+    },
+    {
+      "name": "Abbottabad University of Science and Technology",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "85.00 - 100.00"
+        },
+        "A-": {
+          "points": 3.67,
+          "range": "80.00 - 84.00"
+        },
+        "B+": {
+          "points": 3.33,
+          "range": "75.00 - 79.00"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "71.00 - 74.00"
+        },
+        "B-": {
+          "points": 2.67,
+          "range": "68.00 - 70.00"
+        },
+        "C+": {
+          "points": 2.33,
+          "range": "64.00 - 67.00"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "60.00 - 63.00"
+        },
+        "C-": {
+          "points": 1.67,
+          "range": "57.00 - 59.00"
+        },
+        "D+": {
+          "points": 1.33,
+          "range": "53.00 - 56.00"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50.00 - 52.00"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "0.00 - 49.00"
+        }
+      }
+    },
+    {
+      "name": "Abdul Wali Khan University",
+      "gradingScale": {
+        "A+": {
+          "points": 4.0,
+          "range": "90 - 100"
+        },
+        "A": {
+          "points": 3.75,
+          "range": "85 - 89"
+        },
+        "A-": {
+          "points": 3.5,
+          "range": "80 - 84"
+        },
+        "B+": {
+          "points": 3.25,
+          "range": "75 - 79"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "70 - 74"
+        },
+        "B-": {
+          "points": 2.75,
+          "range": "65 - 69"
+        },
+        "C+": {
+          "points": 2.5,
+          "range": "60 - 64"
+        },
+        "C": {
+          "points": 2.25,
+          "range": "55 - 59"
+        },
+        "C-": {
+          "points": 2.0,
+          "range": "50 - 54"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Below 50"
+        }
+      }
+    },
+    {
+      "name": "Aga Khan University",
+      "gradingScale": {
+        "A+": {
+          "points": 4.0,
+          "range": "95 - 100"
+        },
+        "A": {
+          "points": 4.0,
+          "range": "90 - 94"
+        },
+        "A-": {
+          "points": 3.7,
+          "range": "85 - 89"
+        },
+        "B+": {
+          "points": 3.3,
+          "range": "80 - 84"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "75 - 79"
+        },
+        "B-": {
+          "points": 2.7,
+          "range": "70 - 74"
+        },
+        "C+": {
+          "points": 2.3,
+          "range": "65 - 69"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "60 - 64"
+        },
+        "C-": {
+          "points": 1.7,
+          "range": "55 - 59"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Below 55"
+        },
+        "P": {
+          "points": "-",
+          "range": "Pass"
+        },
+        "I": {
+          "points": "-",
+          "range": "Incomplete"
+        },
+        "IP": {
+          "points": "-",
+          "range": "In Progress"
+        },
+        "W": {
+          "points": "-",
+          "range": "Withdrawn"
+        },
+        "AU": {
+          "points": "-",
+          "range": "Audit"
+        },
+        "AG": {
+          "points": "-",
+          "range": "Aegrotat Standing"
+        }
+      }
+    },
+    {
+      "name": "Air University",
+      "gradingScale": {
+        "A": {
+          "points": 4.0
+        },
+        "A-": {
+          "points": 3.67
+        },
+        "B+": {
+          "points": 3.33
+        },
+        "B": {
+          "points": 3.0
+        },
+        "B-": {
+          "points": 2.67
+        },
+        "C+": {
+          "points": 2.33
+        },
+        "C": {
+          "points": 2.0
+        },
+        "C-": {
+          "points": 1.67
+        },
+        "D": {
+          "points": 1.0
+        },
+        "F": {
+          "points": 0.0
+        },
+        "I": {
+          "points": null,
+          "note": "Incomplete"
+        }
+      }
+    },
+    {
+      "name": "Alhamd Islamic University",
+      "gradingScale": {
+        "A+": {
+          "points": 4.0,
+          "range": "90 or above"
+        },
+        "A": {
+          "points": 4.0,
+          "range": "86-89"
+        },
+        "A-": {
+          "points": "3.67-3.92",
+          "range": "82-85"
+        },
+        "B+": {
+          "points": "3.33-3.58",
+          "range": "78-81"
+        },
+        "B": {
+          "points": "3.00-3.25",
+          "range": "74-77"
+        },
+        "B-": {
+          "points": "2.67-2.92",
+          "range": "70-73"
+        },
+        "C+": {
+          "points": "2.33-2.58",
+          "range": "66-69"
+        },
+        "C": {
+          "points": "2.00-2.25",
+          "range": "62-65"
+        },
+        "D+": {
+          "points": "1.33-1.58",
+          "range": "54-57"
+        },
+        "D": {
+          "points": "1.00-1.25",
+          "range": "50-53"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "49 or below"
+        }
+      }
+    },
+    {
+      "name": "BUITEMS",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "85 and above"
+        },
+        "A-": {
+          "points": 3.7,
+          "range": "80-84"
+        },
+        "B+": {
+          "points": 3.3,
+          "range": "75-79"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "70-74"
+        },
+        "B-": {
+          "points": 2.7,
+          "range": "65-69"
+        },
+        "C": {
+          "points": 2.3,
+          "range": "61-64"
+        },
+        "D": {
+          "points": 2.0,
+          "range": "58-60"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "0-57"
+        }
+      }
+    },
+    {
+      "name": "Bahria University",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "87 - 100"
+        },
+        "B+": {
+          "points": 3.5,
+          "range": "80 - 86"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "72 - 79"
+        },
+        "C+": {
+          "points": 2.5,
+          "range": "66 - 71"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "60 - 65"
+        },
+        "D": {
+          "points": 1.5,
+          "range": "50 - 59"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Below 50"
+        },
+        "W": {
+          "points": "Withdraw",
+          "range": "-"
+        },
+        "I": {
+          "points": "Incomplete",
+          "range": "-"
+        }
+      }
+    },
+    {
+      "name": "Balochistan Agriculture University, Quetta",
+      "gradingScale": {
+        "D": {
+          "points": "1.00-1.40",
+          "range": "50-54%"
+        },
+        "C-": {
+          "points": "1.50-1.70",
+          "range": "55-57%"
+        },
+        "C": {
+          "points": "1.80-2.00",
+          "range": "58-60%"
+        },
+        "C+": {
+          "points": "2.10-2.30",
+          "range": "61-64%"
+        },
+        "B-": {
+          "points": "2.40-2.70",
+          "range": "65-69%"
+        },
+        "B": {
+          "points": "2.80-3.00",
+          "range": "70-74%"
+        },
+        "B+": {
+          "points": "3.10-3.30",
+          "range": "75-79%"
+        },
+        "A-": {
+          "points": "3.40-3.90",
+          "range": "80-84%"
+        },
+        "A": {
+          "points": 4.0,
+          "range": "85-100%"
+        }
+      }
+    },
+    {
+      "name": "Balochistan University of Engineering and Technology Khuzdar",
+      "gradingScale": {
+        "A+": {
+          "points": 4.0,
+          "range": "85 and above"
+        },
+        "A": {
+          "points": 3.7,
+          "range": "80-84"
+        },
+        "B+": {
+          "points": 3.3,
+          "range": "75-79"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "70-74"
+        },
+        "B-": {
+          "points": 2.7,
+          "range": "65-69"
+        },
+        "C+": {
+          "points": 2.5,
+          "range": "60-64"
+        },
+        "C": {
+          "points": 2.3,
+          "range": "55-59"
+        },
+        "C-": {
+          "points": 2.0,
+          "range": "50-54"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "40-49"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "0-39"
+        },
+        "I": {
+          "points": "-",
+          "note": "Incomplete"
+        }
+      }
+    },
+    {
+      "name": "COMSATS University Islamabad",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "90 and above",
+          "note": "Excellent"
+        },
+        "A-": {
+          "points": 3.7,
+          "range": "85-89"
+        },
+        "B+": {
+          "points": 3.3,
+          "range": "80-84"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "75-79"
+        },
+        "B-": {
+          "points": 2.7,
+          "range": "70-74"
+        },
+        "C+": {
+          "points": 2.3,
+          "range": "65-69"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "60-64",
+          "note": "Average"
+        },
+        "C-": {
+          "points": 1.7,
+          "range": "55-59"
+        },
+        "D": {
+          "points": 1.3,
+          "range": "50-54",
+          "note": "Minimum passing"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Less than 50",
+          "note": "Fail"
+        }
+      }
+    },
+    {
+      "name": "Central University of Punjab",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "86-100%"
+        },
+        "A-": {
+          "points": 3.67,
+          "range": "82-85%"
+        },
+        "B+": {
+          "points": 3.33,
+          "range": "78-81%"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "74-77%"
+        },
+        "B-": {
+          "points": 2.67,
+          "range": "70-73%"
+        },
+        "C+": {
+          "points": 2.33,
+          "range": "66-69%"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "62-65%"
+        },
+        "C-": {
+          "points": 1.67,
+          "range": "58-61%"
+        },
+        "D+": {
+          "points": 1.33,
+          "range": "54-57%"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50-53%"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Below 50%"
+        },
+        "W": {
+          "points": "-",
+          "note": "Withdrawal"
+        },
+        "I": {
+          "points": "-",
+          "note": "Incomplete"
+        },
+        "N": {
+          "points": "-",
+          "note": "Continued"
+        },
+        "S": {
+          "points": "-",
+          "note": "Satisfactory"
+        },
+        "US": {
+          "points": "-",
+          "note": "Unsatisfactory"
+        },
+        "P/F": {
+          "points": "-",
+          "note": "Pass/Fail"
+        }
+      }
+    },
+    {
+      "name": "City University of Science and Information Technology",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "90-100"
+        },
+        "A-": {
+          "points": 3.67,
+          "range": "86-89"
+        },
+        "B+": {
+          "points": 3.33,
+          "range": "81-85"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "77-80"
+        },
+        "B-": {
+          "points": 2.67,
+          "range": "72-76"
+        },
+        "C+": {
+          "points": 2.33,
+          "range": "68-71"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "63-67"
+        },
+        "C-": {
+          "points": 1.67,
+          "range": "58-62"
+        },
+        "D+": {
+          "points": 1.33,
+          "range": "54-57"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50-53"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Below 50"
+        }
+      }
+    },
+    {
+      "name": "DHA Suffa University",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "86-100"
+        },
+        "A-": {
+          "points": 3.67,
+          "range": "80-85"
+        },
+        "B+": {
+          "points": 3.33,
+          "range": "76-79"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "72-75"
+        },
+        "B-": {
+          "points": 2.67,
+          "range": "68-71"
+        },
+        "C+": {
+          "points": 2.5,
+          "range": "64-67"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "60-63"
+        },
+        "C-": {
+          "points": 1.67,
+          "range": "57-59"
+        },
+        "D+": {
+          "points": 1.33,
+          "range": "54-56"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50-53"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Less than 50"
+        },
+        "W": {
+          "points": "Withdrawn",
+          "range": "-"
+        },
+        "I": {
+          "points": "Incomplete",
+          "range": "-"
+        }
+      }
+    },
+    {
+      "name": "Dawood University",
+      "gradingScale": {
+        "A+": {
+          "points": 4.0,
+          "range": "85 & above"
+        },
+        "A": {
+          "points": 3.7,
+          "range": "80 - 84"
+        },
+        "B+": {
+          "points": 3.5,
+          "range": "75 - 79"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "70 - 74"
+        },
+        "C+": {
+          "points": 2.5,
+          "range": "65 - 69"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "60 - 64"
+        },
+        "D+": {
+          "points": 1.5,
+          "range": "55 - 59"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50 - 54"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Below 50"
+        },
+        "W": {
+          "points": "Withdrawal",
+          "range": "-"
+        },
+        "E": {
+          "points": "Exempted",
+          "range": "-"
+        }
+      }
+    },
+    {
+      "name": "Dow University of Health Sciences",
+      "gradingScale": {
+        "A+": {
+          "points": 4.0,
+          "range": ">85"
+        },
+        "A": {
+          "points": 3.66,
+          "range": "80-84"
+        },
+        "B+": {
+          "points": 3.33,
+          "range": "75-79"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "71-74"
+        },
+        "B-": {
+          "points": 2.66,
+          "range": "68-70"
+        },
+        "C+": {
+          "points": 2.33,
+          "range": "64-67"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "61-63"
+        },
+        "C-": {
+          "points": 1.66,
+          "range": "58-60"
+        },
+        "D+": {
+          "points": 1.3,
+          "range": "54-57"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50-53"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "<50"
+        }
+      }
+    },
+    {
+      "name": "Fast National University Karachi",
+      "gradingScale": {
+        "A+": {
+          "points": 4.0,
+          "interpretation": "Excellent"
+        },
+        "A": {
+          "points": 4.0,
+          "interpretation": "Excellent"
+        },
+        "A-": {
+          "points": 3.67,
+          "interpretation": "Very Good"
+        },
+        "B+": {
+          "points": 3.33,
+          "interpretation": "Very Good"
+        },
+        "B": {
+          "points": 3.0,
+          "interpretation": "Good"
+        },
+        "B-": {
+          "points": 2.67,
+          "interpretation": "Average"
+        },
+        "C+": {
+          "points": 2.33,
+          "interpretation": "Below Average"
+        },
+        "C": {
+          "points": 2.0,
+          "interpretation": "Adequate"
+        },
+        "C-": {
+          "points": 1.67,
+          "interpretation": "Pass"
+        },
+        "D+": {
+          "points": 1.33,
+          "interpretation": "Pass"
+        },
+        "D": {
+          "points": 1.0,
+          "interpretation": "Pass"
+        }
+      }
+    },
+    {
+      "name": "Gandhara University",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "85.00 - 100.00"
+        },
+        "A-": {
+          "points": 3.67,
+          "range": "80.00 - 84.00"
+        },
+        "B+": {
+          "points": 3.33,
+          "range": "75.00 - 79.00"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "71.00 - 74.00"
+        },
+        "B-": {
+          "points": 2.67,
+          "range": "68.00 - 70.00"
+        },
+        "C+": {
+          "points": 2.33,
+          "range": "64.00 - 67.00"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "60.00 - 63.00"
+        },
+        "C-": {
+          "points": 1.67,
+          "range": "57.00 - 59.00"
+        },
+        "D+": {
+          "points": 1.33,
+          "range": "53.00 - 56.00"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50.00 - 52.00"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "0.00 - 49.00"
+        }
+      }
+    },
+    {
+      "name": "Habib University",
+      "gradingScale": {
+        "A+": {
+          "points": 4.0,
+          "range": "97 - 100"
+        },
+        "A": {
+          "points": 4.0,
+          "range": "93 - 96"
+        },
+        "A-": {
+          "points": 3.67,
+          "range": "90 - 92"
+        },
+        "B+": {
+          "points": 3.33,
+          "range": "80 - 89"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "75 - 79"
+        },
+        "B-": {
+          "points": 2.67,
+          "range": "70 - 74"
+        },
+        "C+": {
+          "points": 2.33,
+          "range": "67 - 69"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "63 - 66"
+        },
+        "C-": {
+          "points": 1.67,
+          "range": "60 - 62"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "0 - 59"
+        }
+      }
+    },
+    {
+      "name": "Hamdard University",
+      "gradingScale": {
+        "A+": {
+          "points": 4.0,
+          "range": "90 & above"
+        },
+        "A": {
+          "points": 4.0,
+          "range": "86\u201389"
+        },
+        "A-": {
+          "points": 3.85,
+          "range": "80\u201385"
+        },
+        "B+": {
+          "points": 3.65,
+          "range": "76\u201379"
+        },
+        "B": {
+          "points": 3.35,
+          "range": "73\u201375"
+        },
+        "B-": {
+          "points": 3.15,
+          "range": "70\u201372"
+        },
+        "C+": {
+          "points": 2.95,
+          "range": "66\u201369"
+        },
+        "C": {
+          "points": 2.75,
+          "range": "63\u201365"
+        },
+        "C-": {
+          "points": 2.45,
+          "range": "60\u201362"
+        },
+        "D+": {
+          "points": 2.25,
+          "range": "56\u201359"
+        },
+        "D": {
+          "points": 1.8,
+          "range": "53\u201355"
+        },
+        "D-": {
+          "points": 1.0,
+          "range": "50\u201352"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Below 50"
+        }
+      }
+    },
+    {
+      "name": "Indus Valley School of Art and Architecture",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "90 - 100"
+        },
+        "A-": {
+          "points": 3.7,
+          "range": "85 - 89"
+        },
+        "B+": {
+          "points": 3.3,
+          "range": "80 - 84"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "75 - 79"
+        },
+        "B-": {
+          "points": 2.7,
+          "range": "70 - 74"
+        },
+        "C+": {
+          "points": 2.3,
+          "range": "65 - 69"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "60 - 64"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Below 60"
+        },
+        "Pass/Fail": {
+          "points": "N/A",
+          "range": "N/A"
+        },
+        "I": {
+          "points": "N/A",
+          "range": "Incomplete"
+        },
+        "R": {
+          "points": "N/A",
+          "range": "Attended"
+        },
+        "T": {
+          "points": "N/A",
+          "range": "Transfer Credit"
+        },
+        "W": {
+          "points": "Withdraw",
+          "range": "N/A"
+        }
+      }
+    },
+    {
+      "name": "Information Technology University",
+      "gradingScale": {
+        "A+": {
+          "points": 4.0
+        },
+        "A": {
+          "points": 4.0
+        },
+        "A-": {
+          "points": 3.67
+        },
+        "B+": {
+          "points": 3.33
+        },
+        "B": {
+          "points": 3.0
+        },
+        "B-": {
+          "points": 2.67
+        },
+        "C+": {
+          "points": 2.33
+        },
+        "C": {
+          "points": 2.0
+        },
+        "C-": {
+          "points": 1.67
+        },
+        "D+": {
+          "points": 1.33
+        },
+        "D": {
+          "points": 1.0
+        },
+        "F": {
+          "points": 0.0,
+          "note": "Failure, student must repeat the course"
+        },
+        "I": {
+          "points": "-",
+          "note": "Incomplete"
+        },
+        "W": {
+          "points": "-",
+          "note": "Withdrawn"
+        },
+        "S/U": {
+          "points": "-",
+          "note": "Satisfactory / Unsatisfactory"
+        }
+      }
+    },
+    {
+      "name": "Institute of Business Administration",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "93-100"
+        },
+        "A-": {
+          "points": 3.67,
+          "range": "87-92"
+        },
+        "B+": {
+          "points": 3.33,
+          "range": "82-86"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "77-81"
+        },
+        "B-": {
+          "points": 2.67,
+          "range": "72-76"
+        },
+        "C+": {
+          "points": 2.33,
+          "range": "68-71"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "64-67"
+        },
+        "C-": {
+          "points": 1.67,
+          "range": "60-63"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "0-59"
+        },
+        "I": {
+          "points": "Incomplete",
+          "range": "-"
+        },
+        "W": {
+          "points": "Course Withdrawn",
+          "range": "-"
+        }
+      }
+    },
+    {
+      "name": "International Islamic University Islamabad (IIUI)",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "98 & above"
+        },
+        "B+": {
+          "points": 3.5,
+          "range": "75-79.99"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "70-74.99"
+        },
+        "C+": {
+          "points": 2.5,
+          "range": "65-69.99"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "60-64.99"
+        },
+        "D+": {
+          "points": 1.5,
+          "range": "55-59.99"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50-54.99"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Below 50"
+        }
+      }
+    },
+    {
+      "name": "Iqra University",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "88-100"
+        },
+        "B+": {
+          "points": 3.5,
+          "range": "81-87"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "74-80"
+        },
+        "C+": {
+          "points": 2.5,
+          "range": "67-73"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "60-66"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Below 60"
+        },
+        "I": {
+          "points": "Incomplete",
+          "range": "-"
+        },
+        "W": {
+          "points": "Withdrawal",
+          "range": "-"
+        },
+        "K": {
+          "points": "Course in progress",
+          "range": "-"
+        }
+      }
+    },
+    {
+      "name": "Jinnah Sindh Medical University",
+      "gradingScale": {
+        "A+": {
+          "points": 4.0,
+          "range": "Above 79"
+        },
+        "A": {
+          "points": 4.0,
+          "range": "75-79"
+        },
+        "A-": {
+          "points": 3.7,
+          "range": "70-74"
+        },
+        "B+": {
+          "points": 3.3,
+          "range": "67-69"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "63-66"
+        },
+        "B-": {
+          "points": 2.7,
+          "range": "60-62"
+        },
+        "C+": {
+          "points": 2.3,
+          "range": "56-59"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "50-55"
+        },
+        "U": {
+          "points": 0.0,
+          "range": "Below 50"
+        }
+      }
+    },
+    {
+      "name": "Jinnah University For Women",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "85.00 - 100.00"
+        },
+        "A-": {
+          "points": 3.67,
+          "range": "80.00 - 84.00"
+        },
+        "B+": {
+          "points": 3.33,
+          "range": "75.00 - 79.00"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "71.00 - 74.00"
+        },
+        "B-": {
+          "points": 2.67,
+          "range": "68.00 - 70.00"
+        },
+        "C+": {
+          "points": 2.33,
+          "range": "64.00 - 67.00"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "60.00 - 63.00"
+        },
+        "C-": {
+          "points": 1.67,
+          "range": "57.00 - 59.00"
+        },
+        "D+": {
+          "points": 1.33,
+          "range": "53.00 - 56.00"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50.00 - 52.00"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "0.00 - 49.00"
+        }
+      }
+    },
+    {
+      "name": "Karachi Institute of Economics and Technology",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "87-100"
+        },
+        "B+": {
+          "points": 3.5,
+          "range": "78-86"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "72-77"
+        },
+        "C+": {
+          "points": 2.5,
+          "range": "66-71"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "60-65"
+        },
+        "D": {
+          "points": 1.5,
+          "range": "50-59"
+        }
+      }
+    },
+    {
+      "name": "Karachi School of Business and Leadership (KSBL)",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": {
+            "Masters": "80 and above",
+            "Bachelors": "85 and above"
+          }
+        },
+        "A-": {
+          "points": 3.66,
+          "range": {
+            "Masters": "75 - 79",
+            "Bachelors": "80 - 84"
+          }
+        },
+        "B+": {
+          "points": 3.33,
+          "range": {
+            "Masters": "70 - 74",
+            "Bachelors": "75 - 79"
+          }
+        },
+        "B": {
+          "points": 3.0,
+          "range": {
+            "Masters": "65 - 69",
+            "Bachelors": "69 - 74"
+          }
+        },
+        "B-": {
+          "points": 2.66,
+          "range": {
+            "Masters": "61 - 64",
+            "Bachelors": "63 - 68"
+          }
+        },
+        "C+": {
+          "points": 2.33,
+          "range": {
+            "Masters": "57 - 60",
+            "Bachelors": "57 - 62"
+          }
+        },
+        "C": {
+          "points": 2.0,
+          "range": {
+            "Masters": "53 - 56",
+            "Bachelors": "52 - 56"
+          }
+        },
+        "C-": {
+          "points": 1.66,
+          "range": {
+            "Masters": "50 - 52",
+            "Bachelors": "47 - 51"
+          }
+        },
+        "D+": {
+          "points": 1.3,
+          "range": {
+            "Masters": "N/A",
+            "Bachelors": "44 - 46"
+          }
+        },
+        "D": {
+          "points": 1.0,
+          "range": {
+            "Masters": "N/A",
+            "Bachelors": "40 - 43"
+          }
+        },
+        "F": {
+          "points": 0.0,
+          "range": {
+            "Masters": "Below 50",
+            "Bachelors": "Below 40"
+          }
+        }
+      }
+    },
+    {
+      "name": "Khyber Medical University",
+      "gradingScale": {
+        "F": {
+          "points": 0.0,
+          "range": "Below 60"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "60-64"
+        },
+        "C+": {
+          "points": 2.5,
+          "range": "65-69"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "70-74"
+        },
+        "B+": {
+          "points": 3.5,
+          "range": "75-79"
+        },
+        "A": {
+          "points": 4.0,
+          "range": "80-89"
+        },
+        "A+": {
+          "points": 4.0,
+          "range": "90-100"
+        }
+      }
+    },
+    {
+      "name": "Lasbela University of Agriculture, Water and Marine Sciences",
+      "gradingScale": {
+        "A": {
+          "points": 4,
+          "range": "80-100%",
+          "note": "Excellent"
+        },
+        "B": {
+          "points": 3,
+          "range": "65-79%",
+          "note": "Good"
+        },
+        "C": {
+          "points": 2,
+          "range": "50-64%",
+          "note": "Satisfactory"
+        },
+        "D": {
+          "points": 1,
+          "range": "40-49%",
+          "note": "Pass"
+        },
+        "F": {
+          "points": 0,
+          "range": "Below 40%",
+          "note": "Fail"
+        }
+      }
+    },
+    {
+      "name": "Liaquat University of Medical and Health Sciences",
+      "gradingScale": {
+        "A1": {
+          "points": 4.0,
+          "range": "80.000 - 100.000",
+          "description": "Outstanding",
+          "usGrade": "A+"
+        },
+        "A+": {
+          "points": 4.0,
+          "range": "80.000 - 100.000",
+          "description": "Outstanding",
+          "usGrade": "A+"
+        },
+        "A": {
+          "points": 3.7,
+          "range": "70.000 - 79.990",
+          "description": "Excellent",
+          "usGrade": "A"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "60.000 - 69.990",
+          "description": "Very Good",
+          "usGrade": "AB"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "50.000 - 59.990",
+          "description": "Good",
+          "usGrade": "B"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "40.000 - 49.990",
+          "description": "Fair",
+          "usGrade": "C"
+        },
+        "E": {
+          "points": 0.7,
+          "range": "33.000 - 39.990",
+          "description": "Satisfactory",
+          "usGrade": "D"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "0.000 - 32.990",
+          "description": "Fail",
+          "usGrade": "F"
+        }
+      }
+    },
+    {
+      "name": "Mehran University of Engineering and Technology",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "75.000 - 100.000"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "60.000 - 74.000"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "50.000 - 59.000"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "0.000 - 49.000"
+        }
+      }
+    },
+    {
+      "name": "Mirpur University of Science and Technology (MUST)",
+      "gradingScale": {
+        "F": {
+          "points": 0.0,
+          "range": "<50"
+        },
+        "C-": {
+          "points": 2.0,
+          "range": "50 - 50.99"
+        },
+        "C": {
+          "points": 2.25,
+          "range": "55 - 55.99"
+        },
+        "C+": {
+          "points": 2.5,
+          "range": "60 - 60.99"
+        },
+        "B-": {
+          "points": 2.75,
+          "range": "65 - 65.99"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "70 - 70.99"
+        },
+        "B+": {
+          "points": 3.25,
+          "range": "75 - 75.99"
+        },
+        "A-": {
+          "points": 3.5,
+          "range": "80 - 84.99"
+        },
+        "A": {
+          "points": 3.75,
+          "range": "85 - 89.99"
+        },
+        "A+": {
+          "points": 4.0,
+          "range": "90 - 100"
+        }
+      }
+    },
+    {
+      "name": "Mohammad Ali Jinnah University",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "86 \u2013 100"
+        },
+        "A-": {
+          "points": 3.67,
+          "range": "82 \u2013 85"
+        },
+        "B+": {
+          "points": 3.33,
+          "range": "78 \u2013 81"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "74 \u2013 77"
+        },
+        "B-": {
+          "points": 2.67,
+          "range": "70 \u2013 73"
+        },
+        "C+": {
+          "points": 2.33,
+          "range": "66 \u2013 69"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "62 \u2013 65"
+        },
+        "C-": {
+          "points": 1.67,
+          "range": "58 \u2013 61"
+        },
+        "D+": {
+          "points": 1.33,
+          "range": "54 \u2013 57"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50 \u2013 53"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Below 50"
+        }
+      }
+    },
+    {
+      "name": "NED UNIVERSITY OF ENGINEERING & TECHNOLOGY",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "88 - 100"
+        },
+        "A-": {
+          "points": 3.7,
+          "range": "80 - 87"
+        },
+        "B+": {
+          "points": 3.4,
+          "range": "75 - 79"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "70 - 74"
+        },
+        "B-": {
+          "points": 2.7,
+          "range": "67 - 69"
+        },
+        "C+": {
+          "points": 2.4,
+          "range": "64 - 66"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "60 - 63"
+        },
+        "C-": {
+          "points": 1.7,
+          "range": "57 - 59"
+        },
+        "D+": {
+          "points": 1.4,
+          "range": "54 - 56"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50 - 53"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Below 50"
+        },
+        "S": {
+          "points": "-",
+          "range": "Satisfactory"
+        },
+        "U": {
+          "points": "-",
+          "range": "Unsatisfactory"
+        },
+        "P": {
+          "points": "-",
+          "range": "50 - 100 Pass in non-credit course"
+        },
+        "X": {
+          "points": "-",
+          "range": "Exempted"
+        },
+        "I": {
+          "points": "-",
+          "range": "Incomplete"
+        }
+      }
+    },
+    {
+      "name": "National University Of Modern Languages (NUML)",
+      "gradingScale": {
+        "A1": {
+          "range": "90-100",
+          "USGrade": "A+"
+        },
+        "A2": {
+          "range": "80-89",
+          "USGrade": "A+"
+        },
+        "A3": {
+          "range": "77-79",
+          "USGrade": "A"
+        },
+        "B1": {
+          "range": "74-76",
+          "USGrade": "A"
+        },
+        "B2": {
+          "range": "70-73",
+          "USGrade": "A"
+        },
+        "B3": {
+          "range": "67-69",
+          "USGrade": "A-"
+        },
+        "C1": {
+          "range": "64-66",
+          "USGrade": "B+"
+        },
+        "C2": {
+          "range": "60-63",
+          "USGrade": "B"
+        },
+        "D": {
+          "range": "50-59",
+          "USGrade": "C"
+        }
+      }
+    },
+    {
+      "name": "National University of Sciences & Technology",
+      "gradingScale": {
+        "A": {
+          "range": "80-100",
+          "pointsMajor": 4.0,
+          "pointsOther": 4.0
+        },
+        "B+": {
+          "range": "70-79",
+          "pointsMajor": 3.5,
+          "pointsOther": 3.5
+        },
+        "B": {
+          "range": "60-69",
+          "pointsMajor": 3.0,
+          "pointsOther": 3.0
+        },
+        "C+": {
+          "range": "55-59",
+          "pointsMajor": 2.5,
+          "pointsOther": 2.5
+        },
+        "C": {
+          "range": "50-54",
+          "pointsMajor": null,
+          "pointsOther": 2.0
+        },
+        "D+": {
+          "range": "45-49",
+          "pointsMajor": null,
+          "pointsOther": 1.5
+        },
+        "D": {
+          "range": "40-44",
+          "pointsMajor": null,
+          "pointsOther": 1.0
+        },
+        "F": {
+          "range": "Below 40 / <55%",
+          "pointsMajor": 0.0,
+          "pointsOther": 0.0
+        },
+        "I": {
+          "pointsMajor": null,
+          "pointsOther": null,
+          "note": "Incomplete"
+        },
+        "W": {
+          "note": "Dropped"
+        },
+        "Q": {
+          "note": "Qualified"
+        },
+        "T": {
+          "note": "Transfer"
+        },
+        "XF": {
+          "pointsMajor": 0.0,
+          "pointsOther": 0.0,
+          "note": "F Grade due to shortage of attendance"
+        }
+      }
+    },
+    {
+      "name": "Pakistan Institute of Engineering & Applied Sciences (PIEAS)",
+      "gradingScale": {
+        "A+": {
+          "points": 4.0,
+          "range": "\u2265 85"
+        },
+        "A": {
+          "points": 4.0,
+          "range": "80-84"
+        },
+        "A-": {
+          "points": 3.67,
+          "range": "75-79"
+        },
+        "B+": {
+          "points": 3.33,
+          "range": "70-74"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "65-69"
+        },
+        "B-": {
+          "points": 2.67,
+          "range": "60-64"
+        },
+        "C+": {
+          "points": 2.33,
+          "range": "55-59"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "50-54"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "45-49"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "<45"
+        }
+      }
+    },
+    {
+      "name": "Quaid e Azam University Islamabad",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "80 and above"
+        },
+        "A-": {
+          "points": 3.8,
+          "range": "76-79"
+        },
+        "B+": {
+          "points": 3.5,
+          "range": "72-75"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "68-71"
+        },
+        "B-": {
+          "points": 2.8,
+          "range": "64-67"
+        },
+        "C+": {
+          "points": 2.5,
+          "range": "60-63"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "55-59"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50-54"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "0-49"
+        }
+      }
+    },
+    {
+      "name": "Sarhad University of Science and Information Technology",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "85 - 100",
+          "remark": "Excellent"
+        },
+        "B+": {
+          "points": 3.5,
+          "range": "78 - 84",
+          "remark": "Outstanding"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "70 - 77",
+          "remark": "Good"
+        },
+        "C+": {
+          "points": 2.5,
+          "range": "65 - 69",
+          "remark": "Above Average"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "60 - 64",
+          "remark": "Average"
+        },
+        "D+": {
+          "points": 1.5,
+          "range": "55 - 59",
+          "remark": "Below Average"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50 - 54",
+          "remark": "Poor but Passing"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "<50",
+          "remark": "Failing"
+        },
+        "I": {
+          "points": "-",
+          "note": "Incomplete"
+        },
+        "W": {
+          "points": "-",
+          "note": "Withdrawn"
+        },
+        "S": {
+          "points": "-",
+          "note": "Satisfactory"
+        },
+        "U": {
+          "points": "-",
+          "note": "Unsatisfactory"
+        },
+        "V": {
+          "points": "-",
+          "note": "Verified"
+        }
+      }
+    },
+    {
+      "name": "Shah Abdul Latif University Khairpur",
+      "gradingScale": {
+        "F": {
+          "points": 0.0,
+          "range": "<60"
+        },
+        "C1": {
+          "points": 2.0,
+          "range": "60 - 61.49"
+        },
+        "C2": {
+          "points": 2.12,
+          "range": "61.5 - 62.99"
+        },
+        "C3": {
+          "points": 2.25,
+          "range": "63 - 64.49"
+        },
+        "C4": {
+          "points": 2.37,
+          "range": "64.5 - 65.99"
+        },
+        "C5": {
+          "points": 2.5,
+          "range": "66 - 67.49"
+        },
+        "C6": {
+          "points": 2.62,
+          "range": "67.5 - 68.99"
+        },
+        "C7": {
+          "points": 2.75,
+          "range": "69 - 70.49"
+        },
+        "B1": {
+          "points": 2.87,
+          "range": "70.5 - 71.99"
+        },
+        "B2": {
+          "points": 3.0,
+          "range": "72 - 73.49"
+        },
+        "B3": {
+          "points": 3.1,
+          "range": "73.5 - 74.99"
+        },
+        "B4": {
+          "points": 3.2,
+          "range": "75 - 76.49"
+        },
+        "B5": {
+          "points": 3.3,
+          "range": "76.5 - 77.99"
+        },
+        "B6": {
+          "points": 3.4,
+          "range": "78 - 79.49"
+        },
+        "B7": {
+          "points": 3.5,
+          "range": "79.5 - 80.99"
+        },
+        "B8": {
+          "points": 3.6,
+          "range": "81 - 82.49"
+        },
+        "B9": {
+          "points": 3.7,
+          "range": "82.5 - 83.99"
+        },
+        "B10": {
+          "points": 3.8,
+          "range": "84 - 85.49"
+        },
+        "B11": {
+          "points": 3.9,
+          "range": "85.5 - 86.99"
+        },
+        "A": {
+          "points": 4.0,
+          "range": "87 - 100"
+        }
+      }
+    },
+    {
+      "name": "Shaheed Benazir Bhutto Women University",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "85 and above",
+          "remark": "Excellent"
+        },
+        "A-": {
+          "points": 3.5,
+          "range": "80-84"
+        },
+        "B+": {
+          "points": 3.2,
+          "range": "75-79",
+          "remark": "Very Good"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "70-74"
+        },
+        "C+": {
+          "points": 2.3,
+          "range": "63-69",
+          "remark": "Good"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "60-62"
+        },
+        "C-": {
+          "points": 1.7,
+          "range": "57-59"
+        },
+        "D+": {
+          "points": 1.3,
+          "range": "53-56",
+          "remark": "Fair"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50-52"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "49 and below",
+          "remark": "Fail"
+        },
+        "I": {
+          "points": "-",
+          "note": "Incomplete"
+        },
+        "W": {
+          "points": "-",
+          "note": "Withdrawal"
+        },
+        "P": {
+          "points": "-",
+          "note": "Pass (Non-Credit Course)"
+        }
+      }
+    },
+    {
+      "name": "Shaheed Zulfiqar Ali Bhutto Institute of Science and Technology (SZABIST)",
+      "gradingScale": {
+        "A+": {
+          "points": 4.0,
+          "range": "90 \u2013 100"
+        },
+        "A": {
+          "points": 3.75,
+          "range": "85 \u2013 89"
+        },
+        "A-": {
+          "points": 3.5,
+          "range": "80 \u2013 84"
+        },
+        "B+": {
+          "points": 3.25,
+          "range": "75 \u2013 79"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "70 \u2013 74"
+        },
+        "B-": {
+          "points": 2.75,
+          "range": "66 \u2013 69"
+        },
+        "C+": {
+          "points": 2.5,
+          "range": "63 \u2013 65"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "60 \u2013 62"
+        },
+        "C-": {
+          "points": 1.5,
+          "range": "55 \u2013 59"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "<55"
+        }
+      }
+    },
+    {
+      "name": "Sindh Agriculture University",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "=>80",
+          "achievement": "Excellent"
+        },
+        "A-": {
+          "points": 3.67,
+          "range": "73-79",
+          "achievement": "Very Good"
+        },
+        "B+": {
+          "points": 3.33,
+          "range": "66-72",
+          "achievement": "Good"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "60-65"
+        },
+        "B-": {
+          "points": 2.67,
+          "range": "56-59"
+        },
+        "C+": {
+          "points": 2.33,
+          "range": "53-55",
+          "achievement": "Satisfactory"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "50-52"
+        },
+        "C-": {
+          "points": 1.67,
+          "range": "46-49",
+          "achievement": "Below average"
+        },
+        "D+": {
+          "points": 1.33,
+          "range": "43-45"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "40-42",
+          "achievement": "Pass"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "<40",
+          "achievement": "Fail"
+        }
+      }
+    },
+    {
+      "name": "Sindh Madresatul Islam University",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "91% - 100%"
+        },
+        "A-": {
+          "points": 3.66,
+          "range": "80% - 90%"
+        },
+        "B+": {
+          "points": 3.33,
+          "range": "75% - 79%"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "71% - 74%"
+        },
+        "B-": {
+          "points": 2.66,
+          "range": "68% - 70%"
+        },
+        "C+": {
+          "points": 2.33,
+          "range": "64% - 67%"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "61% - 63%"
+        },
+        "C-": {
+          "points": 1.66,
+          "range": "58% - 60%"
+        },
+        "D+": {
+          "points": 1.33,
+          "range": "54% - 57%"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50% - 53%"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Below 50%"
+        },
+        "I": {
+          "points": "Incomplete",
+          "range": "-"
+        },
+        "W": {
+          "points": "Withdrawn",
+          "range": "-"
+        },
+        "Frz": {
+          "points": "Freeze",
+          "range": "-"
+        }
+      }
+    },
+    {
+      "name": "Sir Syed University of Engineering and Technology",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "86-100"
+        },
+        "A-": {
+          "points": 3.66,
+          "range": "80-85"
+        },
+        "B+": {
+          "points": 3.33,
+          "range": "75-79"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "70-74"
+        },
+        "B-": {
+          "points": 2.66,
+          "range": "67-69"
+        },
+        "C+": {
+          "points": 2.33,
+          "range": "63-66"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "60-62"
+        },
+        "C-": {
+          "points": 1.66,
+          "range": "57-59"
+        },
+        "D+": {
+          "points": 1.3,
+          "range": "54-56"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50-53"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Less than 50"
+        },
+        "I": {
+          "points": "Incomplete",
+          "range": "-"
+        },
+        "W": {
+          "points": "Withdrawal",
+          "range": "-"
+        },
+        "X": {
+          "points": "Exempted",
+          "range": "-"
+        },
+        "IP": {
+          "points": "In progress",
+          "range": "-"
+        },
+        "WU": {
+          "points": "Short of attendance",
+          "range": "-"
+        }
+      }
+    },
+    {
+      "name": "THE UNIVERSITY OF LARKANO Agriculture",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "80-100%"
+        },
+        "A-": {
+          "points": 3.67,
+          "range": "73-79%"
+        },
+        "B+": {
+          "points": 3.33,
+          "range": "66-72%"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "60-65%"
+        },
+        "B-": {
+          "points": 2.67,
+          "range": "56-59%"
+        },
+        "C+": {
+          "points": 2.33,
+          "range": "53-55%"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "50-52%"
+        },
+        "D+": {
+          "points": 1.33,
+          "range": "41-45%"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "40-42%"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Below 40%"
+        }
+      }
+    },
+    {
+      "name": "THE UNIVERSITY OF LARKANO Engineering",
+      "gradingScale": {
+        "A+": {
+          "points": 4.0,
+          "range": "90-100%"
+        },
+        "A": {
+          "points": 3.5,
+          "range": "81-89%"
+        },
+        "B+": {
+          "points": 3.0,
+          "range": "73-80%"
+        },
+        "B": {
+          "points": 2.5,
+          "range": "65-72%"
+        },
+        "C+": {
+          "points": 2.0,
+          "range": "60-64%"
+        },
+        "C": {
+          "points": 1.5,
+          "range": "55-59%"
+        },
+        "C-": {
+          "points": 1.0,
+          "range": "50-54%"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Below 50%"
+        }
+      }
+    },
+    {
+      "name": "THE UNIVERSITY OF LARKANO Social Science",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "85-100%"
+        },
+        "A-": {
+          "points": 3.6,
+          "range": "80-84%"
+        },
+        "B+": {
+          "points": 3.2,
+          "range": "75-79%"
+        },
+        "B": {
+          "points": 2.8,
+          "range": "70-74%"
+        },
+        "C+": {
+          "points": 2.4,
+          "range": "65-69%"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "60-64%"
+        },
+        "D+": {
+          "points": 1.5,
+          "range": "55-59%"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50-54%"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Below 50%"
+        }
+      }
+    },
+    {
+      "name": "The Islamia University of Bahawalpur",
+      "gradingScale": {
+        "A+": {
+          "points": 4.0,
+          "range": "95-100%",
+          "note": "Excellent"
+        },
+        "A": {
+          "points": 4.0,
+          "range": "90-94%",
+          "note": "Very Good"
+        },
+        "B": {
+          "points": 3.3,
+          "range": "74-73%",
+          "note": "Good"
+        },
+        "C": {
+          "points": 2.9,
+          "range": "69-65%",
+          "note": "Satisfactory"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50-53%",
+          "note": "Poor"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Below 50%",
+          "note": "Fail"
+        }
+      }
+    },
+    {
+      "name": "University of Azad Jammu & Kashmir",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "85% & above"
+        },
+        "A-": {
+          "points": 3.66,
+          "range": "80% - 84%"
+        },
+        "B+": {
+          "points": 3.33,
+          "range": "75% - 79%"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "71% - 74%"
+        },
+        "B-": {
+          "points": 2.66,
+          "range": "68% - 70%"
+        },
+        "C+": {
+          "points": 2.33,
+          "range": "64% - 67%"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "61% - 63%"
+        },
+        "C-": {
+          "points": 1.66,
+          "range": "58% - 60%"
+        },
+        "D+": {
+          "points": 1.33,
+          "range": "54% - 57%"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50% - 53%"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "0% - 49%"
+        }
+      }
+    },
+    {
+      "name": "University of Balochistan (UoB)",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "85-100%"
+        },
+        "A-": {
+          "points": 3.75,
+          "range": "80-84%"
+        },
+        "B+": {
+          "points": 3.5,
+          "range": "75-79%"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "70-74%"
+        },
+        "C+": {
+          "points": 2.5,
+          "range": "65-69%"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "60-64%"
+        },
+        "D+": {
+          "points": 1.5,
+          "range": "55-59%"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50-54%"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Below 50%"
+        },
+        "W": {
+          "points": "-",
+          "note": "Official Withdrawal"
+        }
+      }
+    },
+    {
+      "name": "University of Engineering and Technology, Peshawar",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "85.00 - 100.00",
+          "USGrade": "A"
+        },
+        "A-": {
+          "points": 3.7,
+          "range": "80.00 - 84.99",
+          "USGrade": "A-"
+        },
+        "B+": {
+          "points": 3.3,
+          "range": "75.00 - 79.99",
+          "USGrade": "B+"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "70.00 - 74.99",
+          "USGrade": "B"
+        },
+        "B-": {
+          "points": 2.7,
+          "range": "65.00 - 69.99",
+          "USGrade": "B-"
+        },
+        "C+": {
+          "points": 2.3,
+          "range": "61.00 - 64.99",
+          "USGrade": "C+"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "58.00 - 60.99",
+          "USGrade": "C"
+        },
+        "C-": {
+          "points": 1.7,
+          "range": "55.00 - 57.99",
+          "USGrade": "C-"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50.00 - 54.99",
+          "USGrade": "D"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "0.00 - 49.99",
+          "USGrade": "F"
+        }
+      }
+    },
+    {
+      "name": "University of Karachi",
+      "gradingScale": {
+        "A+": {
+          "points": 4.0,
+          "range": "90 & above"
+        },
+        "A": {
+          "points": 4.0,
+          "range": "85-89"
+        },
+        "A-": {
+          "points": 3.8,
+          "range": "80-84"
+        },
+        "B+": {
+          "points": 3.4,
+          "range": "75-79"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "71-74"
+        },
+        "B-": {
+          "points": 2.8,
+          "range": "68-70"
+        },
+        "C+": {
+          "points": 2.4,
+          "range": "64-67"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "61-63"
+        },
+        "C-": {
+          "points": 1.8,
+          "range": "57-60"
+        },
+        "D+": {
+          "points": 1.4,
+          "range": "53-56"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "45-52"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Below 45"
+        }
+      }
+    },
+    {
+      "name": "University of Lahore",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "85-100%"
+        },
+        "A-": {
+          "points": 3.75,
+          "range": "80-84%"
+        },
+        "B+": {
+          "points": 3.5,
+          "range": "75-79%"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "70-74%"
+        },
+        "C+": {
+          "points": 2.5,
+          "range": "65-69%"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "60-64%"
+        },
+        "D+": {
+          "points": 1.5,
+          "range": "55-59%"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50-54%"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Below 50%"
+        },
+        "W": {
+          "points": "-",
+          "note": "Official Withdrawal"
+        }
+      }
+    },
+    {
+      "name": "University of Management and Technology",
+      "gradingScale": {
+        "A+/A": {
+          "points": 4.0
+        },
+        "A-": {
+          "points": 3.7
+        },
+        "B+": {
+          "points": 3.3
+        },
+        "B": {
+          "points": 3.0
+        },
+        "B-": {
+          "points": 2.7
+        },
+        "C+": {
+          "points": 2.3
+        },
+        "C": {
+          "points": 2.0
+        },
+        "C-": {
+          "points": 1.7
+        },
+        "F": {
+          "points": 0.0
+        },
+        "P": {
+          "points": "-",
+          "note": "Pass"
+        },
+        "I": {
+          "points": "-",
+          "note": "Incomplete"
+        },
+        "W": {
+          "points": "-",
+          "note": "Withdrawal"
+        },
+        "SA": {
+          "points": "-",
+          "note": "Short Attendance"
+        },
+        "S": {
+          "points": "-",
+          "note": "Satisfactory"
+        },
+        "NC": {
+          "points": "-",
+          "note": "Non Credit"
+        }
+      }
+    },
+    {
+      "name": "University of Peshawar",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "85.00 - 100.00"
+        },
+        "A-": {
+          "points": 3.67,
+          "range": "80.00 - 84.00"
+        },
+        "B+": {
+          "points": 3.33,
+          "range": "75.00 - 79.00"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "71.00 - 74.00"
+        },
+        "B-": {
+          "points": 2.67,
+          "range": "68.00 - 70.00"
+        },
+        "C+": {
+          "points": 2.33,
+          "range": "64.00 - 67.00"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "60.00 - 63.00"
+        },
+        "C-": {
+          "points": 1.67,
+          "range": "57.00 - 59.00"
+        },
+        "D+": {
+          "points": 1.33,
+          "range": "53.00 - 56.00"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50.00 - 52.00"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "0.00 - 49.00"
+        }
+      }
+    },
+    {
+      "name": "University of Sindh",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "85-100",
+          "designation": "Very Good"
+        },
+        "A-": {
+          "points": 3.6,
+          "range": "80-84"
+        },
+        "B+": {
+          "points": 3.2,
+          "range": "75-79"
+        },
+        "B": {
+          "points": 2.8,
+          "range": "70-74"
+        },
+        "C+": {
+          "points": 2.4,
+          "range": "65-69",
+          "designation": "Satisfactory"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "60-64"
+        },
+        "D+": {
+          "points": 1.5,
+          "range": "55-59",
+          "designation": "Conditional Pass"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50-54"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Below 50",
+          "designation": "Fail"
+        }
+      }
+    },
+    {
+      "name": "University of the Punjab",
+      "gradingScale": {
+        "A": {
+          "points": 4.0,
+          "range": "86-100%"
+        },
+        "A-": {
+          "points": 3.67,
+          "range": "82-85%"
+        },
+        "B+": {
+          "points": 3.33,
+          "range": "78-81%"
+        },
+        "B": {
+          "points": 3.0,
+          "range": "74-77%"
+        },
+        "B-": {
+          "points": 2.67,
+          "range": "70-73%"
+        },
+        "C+": {
+          "points": 2.33,
+          "range": "66-69%"
+        },
+        "C": {
+          "points": 2.0,
+          "range": "62-65%"
+        },
+        "C-": {
+          "points": 1.67,
+          "range": "58-61%"
+        },
+        "D+": {
+          "points": 1.33,
+          "range": "54-57%"
+        },
+        "D": {
+          "points": 1.0,
+          "range": "50-53%"
+        },
+        "F": {
+          "points": 0.0,
+          "range": "Below 50%"
+        },
+        "W": {
+          "points": "-",
+          "note": "Withdrawal"
+        },
+        "I": {
+          "points": "-",
+          "note": "Incomplete"
+        },
+        "N": {
+          "points": "-",
+          "note": "Continued"
+        },
+        "S": {
+          "points": "-",
+          "note": "Satisfactory"
+        },
+        "US": {
+          "points": "-",
+          "note": "Unsatisfactory"
+        },
+        "P/F": {
+          "points": "-",
+          "note": "Pass/Fail"
+        }
+      }
+    },
+    {
+      "name": "Ziauddin University",
+      "gradingScale": {
+        "A++": {
+          "points": 5.0,
+          "range": "95% To 100%"
+        },
+        "A+": {
+          "points": 4.7,
+          "range": "90% To 94%"
+        },
+        "A": {
+          "points": 4.3,
+          "range": "85% To 89%"
+        },
+        "B++": {
+          "points": 4.0,
+          "range": "80% To 84%"
+        },
+        "B+": {
+          "points": 3.7,
+          "range": "75% To 79%"
+        },
+        "B": {
+          "points": 3.3,
+          "range": "70% To 74%"
+        },
+        "C": {
+          "points": 3.0,
+          "range": "60% To 69%"
+        },
+        "D": {
+          "points": 2.0,
+          "range": "50% To 59%"
+        },
+        "E": {
+          "points": 1.0,
+          "range": "40% To 49%"
+        },
+        "U": {
+          "points": 0.0,
+          "range": "Less Than 40%"
+        }
+      }
+    }
+  ]
+}

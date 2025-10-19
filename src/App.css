@@ -1,0 +1,234 @@
+/* 🌿 Enhanced Mint Green & Teal UI Theme */
+
+/* --- Base Setup --- */
+* {
+  box-sizing: border-box;
+  transition: all 0.25s ease-in-out;
+}
+
+body {
+  font-family: "Inter", "Poppins", sans-serif;
+  background: linear-gradient(135deg, #f0fdfa, #ccfbf1);
+  color: #0f766e;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- Navbar --- */
+.navbar {
+  background: linear-gradient(90deg, #0d9488, #14b8a6);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+  padding-top: 0.4rem !important;
+  padding-bottom: 0.4rem !important;
+  min-height: 60px;
+  backdrop-filter: blur(6px);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: #ffffff !important;
+  letter-spacing: 0.5px;
+}
+
+.navbar .btn {
+  border-radius: 20px;
+  font-weight: 500;
+  font-size: 0.9rem;
+  padding: 6px 14px !important;
+  background-color: #2dd4bf;
+  border: none;
+  color: #fff;
+}
+
+.navbar .btn:hover {
+  background-color: #0d9488;
+  transform: translateY(-1px);
+}
+
+/* --- Page Container --- */
+.container {
+  max-width: 900px;
+  margin-top: 60px;
+  animation: fadeIn 0.6s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Headings --- */
+h2 {
+  color: #0f766e;
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-align: center;
+  position: relative;
+}
+
+h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 3px;
+  background-color: #2dd4bf;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* --- Cards --- */
+.card {
+  border: none;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+  padding: 30px;
+  margin-bottom: 30px;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Buttons --- */
+.btn-primary {
+  background: linear-gradient(90deg, #2dd4bf, #0d9488);
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  padding: 10px 20px;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(90deg, #14b8a6, #0f766e);
+  box-shadow: 0 4px 12px rgba(45, 212, 191, 0.4);
+  transform: translateY(-2px);
+}
+
+.btn-outline-secondary {
+  border: 1.5px solid #0f766e;
+  color: #0f766e;
+  border-radius: 12px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.btn-outline-secondary:hover {
+  background-color: #0f766e;
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+/* --- Inputs & Dropdowns --- */
+input,
+select {
+  border-radius: 10px !important;
+  border: 1px solid #a7f3d0 !important;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  background-color: #ffffff;
+}
+
+input:focus,
+select:focus {
+  border-color: #2dd4bf !important;
+  box-shadow: 0 0 5px rgba(45, 212, 191, 0.4);
+  outline: none;
+}
+
+/* --- Alerts --- */
+.alert {
+  border-radius: 10px;
+  font-weight: 600;
+  background-color: #ecfdf5;
+  border: 1px solid #99f6e4;
+  color: #0f766e;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* --- Footer --- */
+.footer {
+  margin-top: 40px;
+  text-align: center;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.footer a {
+  color: #0f766e;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer a:hover {
+  color: #14b8a6;
+}
+
+/* --- Smooth Card Transition --- */
+form,
+.card,
+.btn,
+input,
+select {
+  transition: all 0.25s ease-in-out;
+}
+
+
+.calc-logo {
+  display: block;
+  margin: 0 auto 20px auto;   /* centers + adds spacing below */
+  width: 200px;               /* 👈 adjust this (try 100–150px) */
+  height: auto;
+  object-fit: contain;        /* keeps image proportions */
+  opacity: 0.95;              /* optional for a softer look */
+  transition: transform 0.2s ease-in-out;  /* optional hover effect */
+}
+
+.calc-logo:hover {
+  transform: scale(1.05);     /* small zoom on hover */
+}
+
+.home-logo {
+  display: block;
+  margin: 0 auto 20px auto;   /* centers + adds spacing below */
+  width: 100px;               /* 👈 adjust this (try 100–150px) */
+  height: auto;
+  object-fit: contain;        /* keeps image proportions */
+  opacity: 0.95;              /* optional for a softer look */
+  transition: transform 0.2s ease-in-out;  /* optional hover effect */
+}
+
+.home-logo:hover {
+  transform: scale(1.05);     /* small zoom on hover */
+}
+/* Make navbar text white */
+.custom-navbar {
+  background-color: #0f172a !important; /* dark navy */
+  padding: 0.6rem 2rem;
+}
+
+.custom-navbar .nav-link {
+  color: white !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover {
+  color: #38bdf8 !important; /* light blue hover */
+}
+
+.navbar-nav {
+  align-items: center;
+}
+
+.navbar-logo {
+  height: 50px; /* keep original logo size */
+  width: auto;
+}
+
+
