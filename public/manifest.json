@@ -8,12 +8,12 @@
       "type": "image/x-icon"
     },
     {
-      "src": "App.jpg",
+      "src": "home.png",
       "type": "image/jpg",
       "sizes": "192x192"
     },
     {
-      "src": "App.jpg",
+      "src": "home.png",
       "type": "image/jpg",
       "sizes": "512x512"
     }
