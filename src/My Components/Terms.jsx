@@ -1,6 +1,6 @@
 export function Terms() {
   return (
-    <div className="card p-4">
+    <div className="card page-card p-4 mx-auto">
       <h2>Terms & Conditions</h2>
       <p>
         By using this GPA & CGPA calculator, you agree to use it responsibly.
