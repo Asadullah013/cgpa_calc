@@ -263,4 +263,62 @@ select {
   font-size: 0.85rem;
 }
 
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+#app-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+}
+
+.footer-hidden {
+  opacity: 0;
+  transform: translateY(20px);
+  pointer-events: none;
+}
+
+.footer-visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.4s ease-in-out;
+}
+
+/* Page-specific cards like Terms / Privacy / Blog */
+/* Page-specific cards like Terms / Privacy / Blog */
+.page-card {
+  max-width: 700px;
+  width: 95%;
+  margin: 40px auto;
+  padding: 30px 15px; /* 👈 horizontal padding for mobile */
+  border-radius: 16px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  transition: all 0.3s ease;
+  
+}
+
+
+/* Hover effect */
+.page-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Optional: Center content vertically if page is empty */
+.main-content.page-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 40px 15px;
+}
 
