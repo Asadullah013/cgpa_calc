@@ -5,11 +5,13 @@ import GPACalculator from "./My Components/GPACalculator";
 import CGPACalculator from "./My Components/CGPACalculator";
 import Header from "./My Components/Header";
 import './App.css';
-import gradingSystems from "./utils/gradingSystems.json";
 import About from "./My Components/About";
 import Contact from "./My Components/Contact";
-
-
+import PrivacyPolicy from "./My Components/PrivacyPolicy";
+import { Terms } from "./My Components/Terms";
+import { Blog } from "./My Components/Blog";
+import { GPAvsCGPA } from "./My Components/GPAvsCGPA";
+import Footer from "./My Components/Footer";
 
 
 export default function App() {
@@ -17,24 +19,21 @@ export default function App() {
     <Router>
       <Header />
       <div className="container mt-5">
-
         <Routes>
-          {/* Home Page — select University + Type */}
+          {/* Main Pages */}
           <Route path="/" element={<Home />} />
-
-          {/* GPA Calculator Page */}
           <Route path="/gpa" element={<GPACalculator />} />
-
-          {/* CGPA Calculator Page */}
           <Route path="/cgpa" element={<CGPACalculator />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/contact" element={<Contact />} />
 
-          {/* About Page */}
-<Route path="/about" element={<About />} />
-
-{/* Contact Page */}
-<Route path="/contact" element={<Contact />} />
-
+          {/* Legal + Blog */}
+          <Route path="/privacy" element={<PrivacyPolicy />} />
+          <Route path="/terms" element={<Terms />} />
+          <Route path="/blog" element={<Blog />} />
+          <Route path="/blog/gpa-vs-cgpa" element={<GPAvsCGPA />} />
         </Routes>
+        <Footer />
       </div>
     </Router>
   );
